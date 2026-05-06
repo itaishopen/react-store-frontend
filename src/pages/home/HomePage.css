@@ -1,0 +1,14 @@
+/* ═══════════════════════════════════════
+   HOME PAGE
+   ═══════════════════════════════════════ */
+
+.home-page {
+  width: 100%;
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 20px 14px 40px;
+
+  @media (min-width: 480px)  { padding: 24px 16px 48px; }
+  @media (min-width: 640px)  { padding: 28px 24px 56px; }
+  @media (min-width: 1024px) { padding: 36px 40px 72px; }
+}
